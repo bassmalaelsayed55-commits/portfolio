@@ -127,7 +127,7 @@
     <div>
       <p class="eyebrow">Frontend Developer</p>
       <h1>Bassmala Elsayed</h1>
-      <p class="lead">I build responsive pages with HTML, CSS and JavaScript: layout and structure with Flexbox, Grid and media queries, and behaviour with the DOM, form validation and data from public APIs.</p>
+      <p class="lead">I build responsive pages with HTML, CSS and JavaScript: layout and structure with Flexbox, Grid and media queries, and behaviour with JavaScript, the DOM and data from public APIs.</p>
       <p class="hero-meta">Cairo, Egypt &middot; <a href="mailto:bassmalaelsayed19@gmail.com">bassmalaelsayed19@gmail.com</a></p>
       <div class="btnrow">
         <a class="btn" href="#projects">See the projects</a>
@@ -146,13 +146,13 @@
     <div class="about-grid">
       <div>
         <div class="section-head"><h2>About</h2></div>
-        <p>I'm a frontend developer in Cairo. My work so far is eleven projects built from scratch, each one live and open source: page structure and layout in HTML and CSS, then interaction in JavaScript.</p>
+        <p>I'm a frontend developer in Cairo. My work so far is eleven projects, each one live and open source: page structure and layout in HTML and CSS, then interaction in JavaScript.</p>
         <p>I studied Information Systems at El Shorouk Academy, and I keep the code for everything here on GitHub. Every project below has a demo you can open and a repository you can read.</p>
       </div>
       <aside class="panel">
         <h3>What I work with</h3>
         <ul class="chips">
-          <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>CSS Grid</li><li>Media queries</li><li>JavaScript</li><li>DOM</li><li>fetch &amp; APIs</li><li>Form validation</li><li>Git</li><li>GitHub</li>
+          <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>CSS Grid</li><li>Media queries</li><li>JavaScript</li><li>DOM</li><li>fetch &amp; APIs</li><li>localStorage</li><li>Git</li><li>GitHub</li>
         </ul>
         <p class="edu"><strong>BSc Information Systems</strong><br>El Shorouk Academy, 2022&ndash;2026</p>
       </aside>
@@ -169,7 +169,7 @@
     <div class="grid">
       <article class="card">
         <h3>CraftCorner</h3>
-        <p>E-commerce storefront for handmade art: a product grid with discount badges, a countdown hero and new-arrival collections.</p>
+        <p>Handmade-art shop page: seven product cards with prices and discount badges, a countdown strip, four new-arrival collections and a delivery strip. HTML and CSS with Grid and Flexbox, with breakpoints at 1024, 768 and 480px.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/CraftCorner/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -178,8 +178,8 @@
       </article>
       <article class="card">
         <h3>TeamFlow</h3>
-        <p>Dark landing page for a project management product: stat counters, feature and integration cards, and three pricing plans.</p>
-        <ul class="tags"><li>HTML</li><li>CSS Grid</li></ul>
+        <p>Dark landing page for a project management product: a hero with a Get Started button, four stat counters, and feature blocks for team, tools and collaboration. HTML and CSS with Flexbox.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/TeamFlow/" target="_blank" rel="noopener">Live demo &#8599;</a>
           <a href="https://github.com/bassmalaelsayed55-commits/TeamFlow" target="_blank" rel="noopener">Code</a>
@@ -187,8 +187,8 @@
       </article>
       <article class="card">
         <h3>Books CRUD</h3>
-        <p>A book list you can add to, edit and delete from, with every change drawn straight into the page.</p>
-        <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
+        <p>A book list kept in the browser: add a book with its cover image and PDF file, delete it again, and the cards are redrawn from the saved array in localStorage. HTML with Bootstrap classes and plain JavaScript.</p>
+        <ul class="tags"><li>JavaScript</li><li>localStorage</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Books-CRUD/" target="_blank" rel="noopener">Live demo &#8599;</a>
           <a href="https://github.com/bassmalaelsayed55-commits/Books-CRUD" target="_blank" rel="noopener">Code</a>
@@ -196,7 +196,7 @@
       </article>
       <article class="card">
         <h3>Currency Converter</h3>
-        <p>Converts between currencies using live exchange rates from the Frankfurter API.</p>
+        <p>Converts between currencies with live rates from the Frankfurter API: the currency list is fetched on load, the amount is checked, and failures show in a status line.</p>
         <ul class="tags"><li>JavaScript</li><li>fetch</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Currency-Converter/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -205,7 +205,7 @@
       </article>
       <article class="card">
         <h3>Image Slider</h3>
-        <p>Builds a set of image cards from a data array and slides through them.</p>
+        <p>Builds three photo cards from a data array in JavaScript, each with a translucent text box over the image, and lays them out in a row with Flexbox.</p>
         <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Image-Slider/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -214,7 +214,7 @@
       </article>
       <article class="card">
         <h3>Login Form</h3>
-        <p>A login card built entirely in JavaScript: the form is created in the DOM and validated before it submits.</p>
+        <p>A login card built entirely in JavaScript: the inputs, button and footer are created in the DOM and styled with inline styles, with no HTML markup in the page.</p>
         <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Login-Form/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -223,7 +223,7 @@
       </article>
       <article class="card">
         <h3>Recipe Finder</h3>
-        <p>Searches a public recipe API and lays the results out as cards.</p>
+        <p>Fetches recipes by type from the DummyJSON API: sixteen filter buttons, result cards with photo, name and cuisine, plus loading, empty and error states.</p>
         <ul class="tags"><li>JavaScript</li><li>fetch</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Recipe-Finder/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -232,7 +232,7 @@
       </article>
       <article class="card">
         <h3>Family Bakery</h3>
-        <p>Bakery landing page with a hero, a who-we-are block, a product grid and a contact section, responsive with media queries.</p>
+        <p>Bakery landing page: hero, a who-we-are block with four points, three product cards and a contact section, with media queries at 900 and 600px.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Family-Bakery/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -241,7 +241,7 @@
       </article>
       <article class="card">
         <h3>Food Lover</h3>
-        <p>Restaurant site with the menu split into four courses, an offers strip and a food gallery.</p>
+        <p>Restaurant site with a hero, a short history, three special offers with prices, a menu split by time of day, and a photo gallery.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Food-Lover/" target="_blank" rel="noopener">Live demo &#8599;</a>
@@ -250,8 +250,8 @@
       </article>
       <article class="card">
         <h3>Registration Form</h3>
-        <p>A multi-field sign-up form with radio buttons and a dropdown, laid out and styled in CSS.</p>
-        <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+        <p>A sign-up form with text, phone, email and password fields, radio buttons, checkboxes and a dropdown with grouped options, built in HTML with a few inline colours.</p>
+        <ul class="tags"><li>HTML</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Registration-Form/" target="_blank" rel="noopener">Live demo &#8599;</a>
           <a href="https://github.com/bassmalaelsayed55-commits/Registration-Form" target="_blank" rel="noopener">Code</a>
@@ -259,7 +259,7 @@
       </article>
       <article class="card">
         <h3>Revolving Restaurant</h3>
-        <p>Restaurant page that alternates text blocks and food photography down the page.</p>
+        <p>A page laid out with an HTML table: three rows alternating placeholder text and food photos, with a background colour from a small stylesheet.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li></ul>
         <div class="card-links">
           <a href="https://bassmalaelsayed55-commits.github.io/Revolving-Restaurant/" target="_blank" rel="noopener">Live demo &#8599;</a>
